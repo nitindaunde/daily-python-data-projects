@@ -6,7 +6,7 @@ One small project every day (30–45 min), plus one big essential project at the
 
 - **Day 1 — Sales Data Cleaning:** Clean a messy sales CSV with Pandas — missing values, duplicates — total sales by product and by region, 2 charts. ✅ Done
 - **Day 2 — Expense Tracker in Python:** Record daily expenses in a CSV, total spend by category, a bar chart. ✅ Done — total Rs 4,652 over 6 days, Food Rs 2,615 biggest
-- **Day 3 — Student Marks Analysis:** Load marks data, average / topper / subject-wise scores, simple charts.
+- **Day 3 — Student Marks Analysis:** Load marks data, average / topper / subject-wise scores, simple charts. ✅ Done — topper Kabir avg 91.8, class avg 75.9, 9 of 20 scored 80+
 - **Day 4 — Weather Data Analysis:** Clean weather data, average temperature by month, line chart.
 - **Day 5 — Sales with Excel + Python:** Same sales data in Excel — Pivot Table and charts — compare with the Python result.
 - **Day 6 — Customer Feedback Word Count:** Count words in feedback text, most common words, a simple bar chart.

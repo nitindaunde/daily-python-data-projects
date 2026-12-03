@@ -1,0 +1,20 @@
+Day 3/20 — Student Marks Analysis 📊
+
+Day 3 project: Student Marks Analysis
+
+I analysed a student marks file (20 students, 5 subjects) with Python and Pandas:
+✅ Found and fixed 1 missing Computer mark (filled with median 83)
+✅ Removed 1 duplicate row
+✅ Average marks per student and subject-wise averages with mean
+✅ Made 2 simple charts with Matplotlib
+
+Result: Topper Kabir — average 91.8, total 459/500. Class average 75.9, and 9 out of 20 students scored 80 or more. Best subject: Computer (79.0). Weakest: History (70.7).
+
+What I learned: averages turn a table of marks into a story fast — one topper, one weak subject, and the same cleaning steps from Days 1 and 2 work on any dataset.
+
+Tomorrow: Day 4 — Weather Data Analysis.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-03-student-marks-analysis
+
+#Python #DataAnalyst #Pandas #DataAnalysis #Fresher #LearnInPublic #Day3 #DataScience

@@ -54,5 +54,17 @@ Data cleaning, exploratory data analysis (EDA), grouping and aggregation, data v
 |-----|---------|--------|
 | Day 1 | Sales Data Cleaning | ✅ Done |
 | Day 2 | Expense Tracker in Python | ✅ Done — total spend Rs 4,652, Food Rs 2,615 |
+| Day 3 | Student Marks Analysis | ✅ Done — topper Kabir, avg 91.8, class avg 75.9 |
+
+## ⭐ Essential projects (from the resume)
+
+The 4 big showcase projects for a fresher Data Analyst portfolio. Each has its own folder here — the daily projects above build the skills for them.
+
+| # | Essential project | Repo folder | Day | Status |
+|---|-------------------|-------------|-----|--------|
+| 1 | Sales Data Analysis and Dashboard | [day-07-superstore-sales-analysis](day-07-superstore-sales-analysis) | Day 7 | ⏳ Planned |
+| 2 | Customer and E-commerce Purchase Analysis | [day-14-ecommerce-sql-python](day-14-ecommerce-sql-python) | Day 14 | ⏳ Planned |
+| 3 | EDA with a Prediction Model | [day-18-simple-prediction-ml](day-18-simple-prediction-ml) | Day 18 | ⏳ Planned |
+| 4 | End-to-End Data Analyst Portfolio Project | [day-20-customer-churn-analysis](day-20-customer-churn-analysis) | Day 20 | ⏳ Planned |
 
 After Day 20: a full LinkedIn summary post with all GitHub links, then job applications start (Data Analyst / AI-ML / Python Developer / Data Scientist — Fresher).
