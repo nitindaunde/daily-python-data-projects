@@ -53,6 +53,6 @@ Data cleaning, exploratory data analysis (EDA), grouping and aggregation, data v
 | Day | Project | Status |
 |-----|---------|--------|
 | Day 1 | Sales Data Cleaning | ✅ Done |
-| Day 2 | (next) | ⏳ Planned — see `20-day-plan.md` |
+| Day 2 | Expense Tracker in Python | ✅ Done — total spend Rs 4,652, Food Rs 2,615 |
 
 After Day 20: a full LinkedIn summary post with all GitHub links, then job applications start (Data Analyst / AI-ML / Python Developer / Data Scientist — Fresher).
