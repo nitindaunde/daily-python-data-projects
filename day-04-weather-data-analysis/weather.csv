@@ -1,0 +1,32 @@
+Date,City,Temperature_C,Humidity_%,Rainfall_mm,Condition
+2026-09-05,Aurangabad,32.5,62,2.5,Cloudy
+2026-09-07,Aurangabad,31.8,65,8.0,Light Rain
+2026-09-09,Aurangabad,33.1,58,0.0,Sunny
+2026-09-12,Aurangabad,30.9,66,0.5,Cloudy
+2026-09-15,Aurangabad,32.0,60,0.0,Sunny
+2026-09-18,Aurangabad,31.2,64,3.2,Light Rain
+2026-09-21,Aurangabad,33.4,55,0.0,Sunny
+2026-09-24,Aurangabad,30.5,68,0.0,Cloudy
+2026-09-27,Aurangabad,32.8,57,0.0,Sunny
+2026-09-30,Aurangabad,31.6,61,0.0,Sunny
+2026-10-03,Aurangabad,31.0,58,0.0,Sunny
+2026-10-06,Aurangabad,30.2,60,1.2,Light Rain
+2026-10-09,Aurangabad,29.8,55,0.0,Sunny
+2026-10-12,Aurangabad,31.5,52,0.0,Sunny
+2026-10-15,Aurangabad,30.0,57,0.0,Cloudy
+2026-10-18,Aurangabad,29.5,59,0.0,Cloudy
+2026-10-21,Aurangabad,30.8,54,0.0,Sunny
+2026-10-24,Aurangabad,28.9,62,0.0,Cloudy
+2026-10-27,Aurangabad,30.4,56,0.0,Sunny
+2026-10-30,Aurangabad,,53,0.0,Sunny
+2026-11-03,Aurangabad,28.5,48,0.0,Sunny
+2026-11-06,Aurangabad,27.9,50,0.0,Sunny
+2026-11-09,Aurangabad,28.8,46,0.0,Sunny
+2026-11-12,Aurangabad,27.2,52,0.0,Cloudy
+2026-11-15,Aurangabad,28.0,49,0.0,Sunny
+2026-11-18,Aurangabad,26.8,54,0.0,Cloudy
+2026-11-21,Aurangabad,27.5,47,0.0,Sunny
+2026-11-24,Aurangabad,28.2,45,0.0,Sunny
+2026-11-27,Aurangabad,26.5,53,0.0,Cloudy
+2026-11-30,Aurangabad,27.8,48,0.0,Sunny
+2026-09-05,Aurangabad,32.5,62,2.5,Cloudy
