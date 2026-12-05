@@ -8,9 +8,9 @@ One small project every day (30–45 min), plus one big essential project at the
 - **Day 2 — Expense Tracker in Python:** Record daily expenses in a CSV, total spend by category, a bar chart. ✅ Done — total Rs 4,652 over 6 days, Food Rs 2,615 biggest
 - **Day 3 — Student Marks Analysis:** Load marks data, average / topper / subject-wise scores, simple charts. ✅ Done — topper Kabir avg 91.8, class avg 75.9, 9 of 20 scored 80+
 - **Day 4 — Weather Data Analysis:** Clean weather data, average temperature by month, line chart. ✅ Done — 30 days Sep–Nov 2026, Sep 32.0°C → Nov 27.7°C (4.3°C fall), total rain 15.4 mm, Nov dry
-- **Day 5 — Sales with Excel + Python:** Same sales data in Excel — Pivot Table and charts — compare with the Python result.
-- **Day 6 — Customer Feedback Word Count:** Count words in feedback text, most common words, a simple bar chart.
-- **Day 7 — ⭐ WEEK 1 BIG PROJECT: Superstore Sales Analysis:** Full EDA on a Superstore-style sales dataset — cleaning, total sales/profit by region, category and product, top 10 products, 4+ charts, findings written up in README.
+- **Day 5 — Sales with Excel + Python:** Same sales data in Excel — Pivot Table and charts — compare with the Python result. ✅ Done — total Rs 3,69,700, 53 units, Python = Excel, all 4 comparison checks difference 0
+- **Day 6 — Customer Feedback Word Count:** Count words in feedback text, most common words, a simple bar chart. ✅ Done (built locally 2026-12-05, not yet pushed) — 20 comments, 100 words, top word "delivery" 10×, avg rating 3.9/5
+- **Day 7 — ⭐ WEEK 1 BIG PROJECT: Superstore Sales Analysis:** Full EDA on a Superstore-style sales dataset — cleaning, total sales/profit by region, category and product, top 10 products, 4+ charts, findings written up in README. ✅ Done (built locally 2026-12-05, for Mon 7 Dec, not yet pushed) — total sales Rs 46,80,219, profit Rs 6,63,257 (14.2%), West top, Laptop top
 - **Day 8 — SQL Basics with Python (sqlite3):** Load sales data into SQLite, SELECT / WHERE / GROUP BY queries, total sales by region in SQL.
 - **Day 9 — E-commerce Orders Analysis:** Orders data — total revenue, orders by month, best-selling products.
 - **Day 10 — Employee Salary Analysis:** Salary by department and role, average / median / range, charts.

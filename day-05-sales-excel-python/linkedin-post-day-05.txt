@@ -1,0 +1,19 @@
+Day 5/20 — Sales with Excel + Python 📊
+
+Day 5 project: Sales with Excel + Python
+
+I took the SAME sales data as Day 1 and analysed it in Excel — then checked it against my Python result:
+✅ Cleaned it the same way (1 missing Sales → filled with median Rs 14,500)
+✅ Built a workbook with openpyxl — Cleaned Data, Pivot by Product, Pivot by Region, Comparison sheet
+✅ Excel SUMIF tables + bar charts — same numbers as Pandas groupby
+
+Result: Python and Excel agree EXACTLY — total Rs 3,69,700, 53 units. Laptop Rs 2,80,500, top region West Rs 1,15,500. All 4 checks in the Comparison sheet: difference 0. Verified by recalculating the workbook.
+
+What I learned: SUMIF in Excel is the formula version of groupby in Pandas — and a PivotTable is the click version of both. Same cleaning, same answer.
+
+Tomorrow: Day 6 — Customer Feedback Word Count.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-05-sales-excel-python
+
+#Python #DataAnalyst #Excel #Pandas #DataAnalysis #Fresher #LearnInPublic #Day5 #DataScience
