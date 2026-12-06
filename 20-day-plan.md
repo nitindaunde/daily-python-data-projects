@@ -11,8 +11,8 @@ One small project every day (30–45 min), plus one big essential project at the
 - **Day 5 — Sales with Excel + Python:** Same sales data in Excel — Pivot Table and charts — compare with the Python result. ✅ Done — total Rs 3,69,700, 53 units, Python = Excel, all 4 comparison checks difference 0
 - **Day 6 — Customer Feedback Word Count:** Count words in feedback text, most common words, a simple bar chart. ✅ Done (built locally 2026-12-05, not yet pushed) — 20 comments, 100 words, top word "delivery" 10×, avg rating 3.9/5
 - **Day 7 — ⭐ WEEK 1 BIG PROJECT: Superstore Sales Analysis:** Full EDA on a Superstore-style sales dataset — cleaning, total sales/profit by region, category and product, top 10 products, 4+ charts, findings written up in README. ✅ Done (built locally 2026-12-05, for Mon 7 Dec, not yet pushed) — total sales Rs 46,80,219, profit Rs 6,63,257 (14.2%), West top, Laptop top
-- **Day 8 — SQL Basics with Python (sqlite3):** Load sales data into SQLite, SELECT / WHERE / GROUP BY queries, total sales by region in SQL.
-- **Day 9 — E-commerce Orders Analysis:** Orders data — total revenue, orders by month, best-selling products.
+- **Day 8 — SQL Basics with Python (sqlite3):** Load sales data into SQLite, SELECT / WHERE / GROUP BY queries, total sales by region in SQL. ✅ Done (built locally 2026-12-06, for Tue 8 Dec, not yet pushed) — total Rs 3,69,700, SQL = Python difference 0, West Rs 1,15,500, Laptop Rs 2,80,500, avg sale Rs 18,485
+- **Day 9 — E-commerce Orders Analysis:** Orders data — total revenue, orders by month, best-selling products. ✅ Done (built locally 2026-12-06, for Wed 9 Dec, not yet pushed) — total revenue Rs 5,04,300, 30 orders, 57 units, avg order Rs 16,810, best month Mar Rs 1,12,000, Laptop top Rs 2,88,000, T-Shirt top by units 14
 - **Day 10 — Employee Salary Analysis:** Salary by department and role, average / median / range, charts.
 - **Day 11 — IPL / Cricket Data Analysis:** Runs by player/team, top scorers, simple charts.
 - **Day 12 — Movie Ratings Analysis:** Ratings by genre/year, top-rated movies, charts.

@@ -1,0 +1,20 @@
+Day 6/20 — Customer Feedback Word Count 📝
+
+Day 6 project: Customer Feedback Word Count
+
+I took 20 customer feedback comments and counted which words customers use most:
+✅ Cleaned the text — lowercase, regex, removed stopwords (the, is, was...)
+✅ Counted with collections.Counter — 100 meaningful words, 31 unique
+✅ Split happy (4-5 stars) vs unhappy (1-2 stars) feedback
+
+Result: "delivery" is the top word — 10 times. Then quality 9, product 8, good 8, fast 7, excellent 7. Average rating 3.9/5.
+Happy customers praise fast delivery most. Unhappy ones mention quality and slow customer support.
+
+What I learned: word counting turns messy text into something you can act on — and without a stopword list, "the" would top the chart and hide the real words.
+
+Tomorrow: Day 7 — ⭐ WEEK 1 BIG PROJECT: Superstore Sales Analysis.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-06-customer-feedback-word-count
+
+#Python #DataAnalyst #DataAnalysis #Fresher #LearnInPublic #Day6 #DataScience
