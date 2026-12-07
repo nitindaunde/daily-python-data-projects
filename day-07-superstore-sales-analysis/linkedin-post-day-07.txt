@@ -1,0 +1,19 @@
+Day 7/20 — ⭐ WEEK 1 BIG PROJECT: Superstore Sales Analysis 📊
+
+Day 7 project: Superstore Sales Analysis — my first big showcase project.
+
+I did a full EDA on a Superstore-style sales dataset (180 orders, Jan–Nov 2026):
+✅ Cleaned it — 2 missing Sales + 2 missing Profit filled with median, 2 duplicates removed
+✅ Sales + profit by region, category, product and month
+✅ 4 charts — sales by region/category, profit by category, monthly trend
+
+Result: total sales Rs 46,80,219, profit Rs 6,63,257 (14.2% margin). West is the top region (Rs 18,71,794), Technology the top category (Rs 24,96,242), Laptop the top product (Rs 14,19,227). Best month: July (Rs 12,53,600). And 8 of 180 orders lost money — that's where profit leaks.
+
+What I learned: Office Supplies had 57 orders but only Rs 82,117 in sales — busy, not profitable. A dashboard should show profit, not just sales.
+
+Tomorrow: Day 8 — SQL Basics with Python (sqlite3).
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-07-superstore-sales-analysis
+
+#Python #DataAnalyst #DataAnalysis #EDA #Fresher #LearnInPublic #Day7 #DataScience
