@@ -1,0 +1,20 @@
+Day 8/20 — SQL Basics with Python 📊
+
+Day 8 project: SQL Basics with Python (sqlite3)
+
+SQL is the skill most fresher Data Analyst jobs ask for — so I started learning it today, with the same sales data from Day 1:
+✅ Loaded 20 sales orders into SQLite with Python — no server, no install
+✅ Wrote 7 SQL queries — SELECT, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT
+✅ Sales by region and by product, all in SQL
+
+Result: total sales Rs 3,69,700 — SQL and Python match exactly, difference Rs 0.
+West is the top region (Rs 1,15,500), Laptop the top product (Rs 2,80,500). Average sale Rs 18,485. Top order: Laptop, Rs 49,000 on 20 Nov.
+
+What I learned: GROUP BY is SQL's version of Pandas groupby. WHERE filters rows before grouping, HAVING filters groups after grouping — and if SQL and Python disagree, the query is wrong, not the data.
+
+Tomorrow: Day 9 — E-commerce Orders Analysis.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-08-sql-basics-python
+
+#Python #SQL #DataAnalyst #DataAnalysis #Fresher #LearnInPublic #Day8 #DataScience
