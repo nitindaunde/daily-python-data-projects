@@ -1,0 +1,19 @@
+Day 9/20 — E-commerce Orders Analysis 📊
+
+Day 9 project: E-commerce Orders Analysis
+
+I took 30 e-commerce orders from Jan–Jun 2026 and answered 3 questions:
+✅ Total revenue — Rs 5,04,300, average order Rs 16,810
+✅ Orders by month — March best (Rs 1,12,000), February weakest (Rs 61,100)
+✅ Best-selling products — Laptop by revenue (Rs 2,88,000), T-Shirt by units (14)
+
+What I learned: units and revenue tell different stories — 14 T-Shirts made only Rs 14,500, while 6 Laptops made Rs 2,88,000. Electronics is 91.5% of this store's revenue.
+
+Cleaning first, like always: 1 duplicate order removed, 2 missing amounts filled with the median (Rs 6,400).
+
+Tomorrow: Day 10 — Employee Salary Analysis.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-09-ecommerce-orders-analysis
+
+#Python #DataAnalyst #DataAnalysis #Fresher #LearnInPublic #Day9 #Ecommerce #Pandas
