@@ -1,0 +1,19 @@
+Day 11/20 — IPL / Cricket Data Analysis 📊
+
+Day 11 project: IPL / Cricket Data Analysis
+
+I took sample batting data for 20 players across 7 teams and answered 3 questions:
+✅ Top scorer — Player G (RCB) with 660 runs, then Player M (SRH) 640
+✅ Fastest scorer — Player M (SRH), strike rate 152.4
+✅ Team totals — SRH highest at 1,435 runs from its sample players, just ahead of RCB 1,420
+
+What I learned: runs alone don't tell the full story — strike rate shows who scores fast, and 59.2% of all runs in this sample came from boundaries.
+
+Cleaning first, like always: 1 duplicate player removed, 1 missing Runs filled with the median (440). Sample data, created for practice.
+
+Tomorrow: Day 12 — Movie Ratings Analysis.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-11-ipl-cricket-data-analysis
+
+#Python #DataAnalyst #DataAnalysis #Fresher #LearnInPublic #Day11 #Pandas

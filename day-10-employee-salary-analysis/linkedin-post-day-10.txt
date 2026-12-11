@@ -1,0 +1,19 @@
+Day 10/20 — Employee Salary Analysis 📊
+
+Day 10 project: Employee Salary Analysis
+
+I took sample salary data for 24 employees across 5 departments and answered 3 questions:
+✅ Salary by department — Engineering highest at Rs 72,000/month average, Data second at Rs 52,400
+✅ Average vs median — average Rs 54,875 but median only Rs 45,000, because a few senior salaries pull the average up
+✅ Salary vs experience — freshers Rs 37,000/month, 5+ years Rs 93,000
+
+What I learned: median tells the real story better than average when senior salaries are in the data. And experience is the biggest salary driver in this sample.
+
+Cleaning first, like always: 1 duplicate employee removed, 1 missing salary filled with the median (Rs 45,000). Sample data, created for practice.
+
+Tomorrow: Day 11 — IPL / Cricket Data Analysis.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-10-employee-salary-analysis
+
+#Python #DataAnalyst #DataAnalysis #Fresher #LearnInPublic #Day10 #Pandas

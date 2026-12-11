@@ -1,0 +1,26 @@
+EmployeeID,Department,Role,ExperienceYears,MonthlySalary
+E01,Data,Data Analyst,1,35000
+E02,Data,Data Analyst,2,42000
+E03,Data,Senior Data Analyst,5,75000
+E04,Data,Data Scientist,3,80000
+E05,Data,Data Analyst,0,30000
+E06,Engineering,Software Engineer,2,60000
+E07,Engineering,Software Engineer,4,85000
+E08,Engineering,Senior Engineer,7,130000
+E09,Engineering,QA Engineer,1,40000
+E10,Engineering,Software Engineer,0,45000
+E11,Sales,Sales Executive,1,32000
+E12,Sales,Sales Executive,3,48000
+E13,Sales,Sales Manager,6,95000
+E14,Sales,Sales Executive,0,28000
+E15,Sales,Business Development,2,52000
+E16,HR,HR Executive,1,30000
+E17,HR,HR Executive,3,42000
+E18,HR,HR Manager,6,80000
+E19,HR,Recruiter,2,38000
+E20,Marketing,Marketing Executive,1,34000
+E21,Marketing,Marketing Executive,3,50000
+E22,Marketing,Marketing Manager,5,85000
+E23,Marketing,Content Writer,2,36000
+E24,Marketing,Marketing Executive,0,
+E02,Data,Data Analyst,2,42000
