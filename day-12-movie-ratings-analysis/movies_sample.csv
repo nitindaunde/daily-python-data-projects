@@ -1,0 +1,22 @@
+Movie,Genre,Year,Rating,Votes
+Movie A,Drama,2021,8.8,120000
+Movie B,Drama,2023,8.6,95000
+Movie C,Drama,2019,8.4,80000
+Movie D,Drama,2024,7.9,60000
+Movie E,Comedy,2022,8.2,110000
+Movie F,Comedy,2020,7.8,70000
+Movie G,Comedy,2024,8.0,85000
+Movie H,Comedy,2018,7.5,50000
+Movie I,Action,2023,8.5,150000
+Movie J,Action,2021,8.1,130000
+Movie K,Action,2024,7.7,90000
+Movie L,Action,2019,7.6,65000
+Movie M,Thriller,2022,8.7,105000
+Movie N,Thriller,2024,8.3,98000
+Movie O,Thriller,2020,8.0,72000
+Movie P,Thriller,2018,7.4,45000
+Movie Q,Romance,2021,8.0,68000
+Movie R,Romance,2023,7.9,62000
+Movie S,Romance,2019,7.6,48000
+Movie T,Romance,2024,,55000
+Movie A,Drama,2021,8.8,120000

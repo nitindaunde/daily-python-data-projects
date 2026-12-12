@@ -1,0 +1,19 @@
+Day 12/20 — Movie Ratings Analysis 📊
+
+Day 12 project: Movie Ratings Analysis
+
+I took sample ratings for 20 movies across 5 genres and answered 3 questions:
+✅ Top rated — Movie A (Drama, 2021) at 8.8, then Movie M (Thriller) 8.7
+✅ Best genre on average — Drama at 8.43, ahead of Thriller 8.10
+✅ Most popular ≠ top rated — Movie I (Action) has the most votes, 150,000, at 8.5
+
+What I learned: a high rating and high votes measure different things, and groupby averages by genre show the pattern faster than reading 20 rows one by one. Overall average 8.05, with 12 of 20 movies at 8.0+.
+
+Cleaning first, like always: 1 duplicate movie removed, 1 missing Rating filled with the median (8.0). Sample data, created for practice.
+
+Tomorrow: Day 13 — Sales Dashboard in Excel.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-12-movie-ratings-analysis
+
+#Python #DataAnalyst #DataAnalysis #Fresher #LearnInPublic #Day12 #Pandas
