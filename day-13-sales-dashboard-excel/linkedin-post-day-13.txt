@@ -1,0 +1,20 @@
+Day 13/20 — Sales Dashboard in Excel 📊
+
+Day 13 project: Sales Dashboard in Excel
+
+I put the whole sales story on one Excel page — 4 KPI cards, product and region tables, and 2 charts. Every number is a live Excel formula, so the dashboard updates itself when the data changes.
+
+✅ Total sales Rs 3,69,700 — 20 orders, 53 units, average order Rs 18,485
+✅ Laptop alone is 75.9% of sales (Rs 2,80,500)
+✅ West is the top region at Rs 1,15,500 (31.2%)
+
+What I learned: SUMIF in Excel does the same job as groupby in Python, and a good dashboard answers the main questions in 10 seconds — total, top product, top region. I cross-checked every Excel formula against Python: exact match, difference 0.
+
+Cleaning first, like always: 1 missing Sales value filled with the median (Rs 14,500). Sample data, created for practice.
+
+Tomorrow: Day 14 — Week 2 big project, E-commerce SQL + Python Analysis.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-13-sales-dashboard-excel
+
+#Excel #DataAnalyst #DataAnalysis #Fresher #LearnInPublic #Day13 #Dashboard
