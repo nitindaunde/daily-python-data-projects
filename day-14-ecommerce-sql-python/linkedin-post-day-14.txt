@@ -1,0 +1,20 @@
+Day 14/20 — Week 2 Big Project: E-commerce SQL + Python ⭐
+
+Day 14 project: E-commerce SQL + Python Analysis
+
+This week I split the data into 3 tables — orders, products, customers — loaded them into SQLite, and answered every question with SQL JOINs: revenue by month, by category, by customer segment, top products, repeat customers.
+
+✅ Total revenue Rs 6,76,800 — 60 orders, 79 units, average order Rs 11,280
+✅ Electronics is 84.3% of revenue; Laptop alone is 49.6%
+✅ Best month June (Rs 1,61,300), weakest May (Rs 42,100)
+
+Biggest surprise: the "New" customer segment spent the most (Rs 3,33,000), ahead of "Premium". A segment label does not guarantee spend — a few big orders drive the total. And my most frequent customer (9 orders) spent less than a 3-order customer. Frequency and value are different things.
+
+I cross-checked the SQL total against Pandas: exact match, difference 0. Sample data, created for practice.
+
+Tomorrow: Day 15 — Power BI Sales Dashboard.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-14-ecommerce-sql-python
+
+#SQL #Python #DataAnalyst #DataAnalysis #Fresher #LearnInPublic #Day14

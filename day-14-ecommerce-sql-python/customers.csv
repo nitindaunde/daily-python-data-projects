@@ -1,0 +1,17 @@
+CustomerID,Customer,Segment,Region
+1,Customer A,Premium,North
+2,Customer B,New,South
+3,Customer C,Regular,East
+4,Customer D,Premium,West
+5,Customer E,New,North
+6,Customer F,Regular,South
+7,Customer G,Premium,East
+8,Customer H,New,West
+9,Customer I,Regular,North
+10,Customer J,Premium,South
+11,Customer K,New,East
+12,Customer L,Regular,West
+13,Customer M,Premium,North
+14,Customer N,New,South
+15,Customer O,Regular,East
+16,Customer P,Premium,West

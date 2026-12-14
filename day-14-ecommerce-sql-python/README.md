@@ -1,24 +1,49 @@
-# Day 14 — ⭐ Essential Project 2: E-commerce SQL + Python Analysis
+# Day 14 — ⭐ Week 2 Big Project: E-commerce SQL + Python Analysis
 
-**20-day Python + Data Analyst plan — Week 2 big project (Day 14)**
+Part of my 20-day Python + Data Analyst plan — the Week 2 showcase project.
 
-**Status: ⏳ Planned — coming on Day 14.** This folder is the home for the second essential project from the resume: **Customer and E-commerce Purchase Analysis**.
+## Question
+When sales data is split across three tables — orders, products and
+customers — can SQL JOINs answer the business questions: revenue by
+month, by category and by customer segment, top products, and repeat
+customers?
 
-## What it will cover
+## Data
+Sample data, created for practice (not real customers):
+- `orders.csv` — 60 orders, Jan–Jun 2026 (OrderID, Date, CustomerID,
+  ProductID, Quantity, Amount)
+- `products.csv` — 10 products with category and unit price
+- `customers.csv` — 16 sample customers with segment (New / Regular /
+  Premium) and region
 
-- Sales data stored in SQLite, with joined tables (orders + products + customers)
-- Revenue by month, by category, and by customer segment
-- Best-selling products and repeat-customer patterns
-- Charts with Matplotlib, plus a short findings report in this README
+## What I built
+`analysis.py` loads the three CSVs into SQLite (`ecommerce.db`) and
+answers each question with SQL — `JOIN`, `GROUP BY`, `HAVING`,
+`strftime` for months — then cross-checks the SQL revenue total against
+Pandas: exact match, difference 0. Two Matplotlib charts are saved from
+the SQL results.
 
-## Skills it will use
+## Findings
+- Total revenue Rs 6,76,800 from 60 orders / 79 units; average order
+  Rs 11,280
+- Electronics dominates: Rs 5,70,500 = 84.3% of revenue from 26 orders;
+  Laptop alone is Rs 3,36,000 (49.6%, 7 units)
+- Best month June 2026 (Rs 1,61,300, 9 orders); weakest May
+  (Rs 42,100, 7 orders) — order count alone does not explain revenue,
+  the product mix does
+- Surprise: the "New" segment spent most (Rs 3,33,000, 49.2%), ahead of
+  Premium (Rs 1,94,900) — a segment label does not guarantee spend; a
+  few big electronics orders drive the total
+- 10 of 16 customers ordered 3+ times; the most frequent (Customer D,
+  9 orders) spent only Rs 30,500, while Customer E spent Rs 99,200 in
+  3 orders — frequency and value are different things
 
-SQL (SELECT, JOIN, GROUP BY, aggregates), Python, Pandas, sqlite3, EDA, Matplotlib visualisation.
+## Files
+- `analysis.py` — SQLite loading, JOIN queries, cross-check, charts
+- `orders.csv`, `products.csv`, `customers.csv` — sample data
+- `ecommerce.db` — the SQLite database built by the script
+- `revenue_by_month.png`, `revenue_by_category.png` — charts
 
-## Daily work that builds up to it
+Run: `python3 analysis.py` (needs pandas + matplotlib; sqlite3 is built in)
 
-- Day 8 — SQL Basics with Python (sqlite3)
-- Day 9 — E-commerce Orders Analysis
-- Days 10–13 — Employee salary, IPL data, movie ratings, Excel sales dashboard
-
-*No results here yet — they will be added on Day 14, only after the code has run and the numbers are verified.*
+Tomorrow: Day 15 — Power BI Sales Dashboard.

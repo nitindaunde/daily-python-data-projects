@@ -1,0 +1,11 @@
+ProductID,Product,Category,UnitPrice
+1,Laptop,Electronics,48000
+2,Smartphone,Electronics,22000
+3,Headphones,Electronics,2500
+4,Smartwatch,Electronics,8000
+5,Shoes,Fashion,3200
+6,T-Shirt,Fashion,1000
+7,Jacket,Fashion,3500
+8,Mixer,Home,4500
+9,Chair,Home,6500
+10,Notebook,Stationery,300
