@@ -1,0 +1,18 @@
+Day 15/20 — Power BI Sales Dashboard 📊
+
+Day 15 project: Power BI Sales Dashboard
+
+Today I turned my Day 14 e-commerce data into a one-page dashboard design: 4 KPI cards on top, revenue by month, by category, by segment and region, plus slicers for Category, Segment, Region and Month.
+
+✅ Total revenue Rs 6,76,800 — 60 orders, average order Rs 11,280
+✅ Electronics is 84.3% of revenue; Laptop alone is 49.6%
+✅ South is the top region (Rs 2,05,100), West the lowest (Rs 85,700) — a 2.4x gap
+
+Honest note: I am learning on my phone right now, so I built the dashboard data, wrote the DAX measures for every KPI card, and checked every number in Python first — category total = month total = grand total, difference 0. The GitHub folder has the data, DAX and layout, so the dashboard rebuilds in Power BI Desktop in minutes. Sample data, created for practice.
+
+Tomorrow: Day 16 — Automate a Weekly Report in Python.
+
+🔗 GitHub:
+https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-15-power-bi-sales-dashboard
+
+#PowerBI #DAX #DataAnalyst #DataAnalysis #Fresher #LearnInPublic #Day15

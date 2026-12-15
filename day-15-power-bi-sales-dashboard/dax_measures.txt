@@ -1,0 +1,26 @@
+Power BI DAX measures — Day 15 Sales Dashboard
+Table name: sales_data (import sales_data.csv)
+
+Total Revenue = SUM(sales_data[Amount])
+
+Total Orders = COUNTROWS(sales_data)
+
+Total Units = SUM(sales_data[Quantity])
+
+Average Order Value = DIVIDE([Total Revenue], [Total Orders])
+
+Total Customers = DISTINCTCOUNT(sales_data[CustomerID])
+
+Electronics Revenue =
+CALCULATE([Total Revenue], sales_data[Category] = "Electronics")
+
+Electronics Share % =
+DIVIDE([Electronics Revenue], [Total Revenue])
+
+Dashboard layout (one page):
+- 4 KPI cards on top: Total Revenue, Total Orders, Average Order
+  Value, Total Customers
+- Column chart: Revenue by Month
+- Bar chart: Revenue by Category
+- Bar chart: Revenue by Segment and by Region
+- Slicers: Category, Segment, Region, Month
