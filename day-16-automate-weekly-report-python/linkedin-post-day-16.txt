@@ -1,0 +1,15 @@
+Day 16 of my 20-day Python + Data Analyst plan 📊
+
+Today I automated a weekly sales report in Python. One script reads the sales data, groups orders into weeks, and writes the report itself — latest week KPIs, change vs last week, top category and region, plus a chart.
+
+From the sample data (60 orders, Jan–Jun 2026):
+• 25 weeks, total revenue Rs 6,76,800
+• Best week: Rs 72,500 (starting 16 Mar)
+• Average week Rs 27,072, but median only Rs 17,000 — big Laptop weeks pull the average up
+• Cross-check difference: 0
+
+The best part: add fresh data, run the script, report is ready. No manual copy-paste.
+
+GitHub: https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-16-automate-weekly-report-python
+
+#DataAnalyst #Python #Pandas #Automation #Fresher #20DayChallenge
