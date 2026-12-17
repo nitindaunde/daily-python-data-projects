@@ -1,0 +1,17 @@
+CustomerID,Customer,last_order,frequency,monetary,recency_days,segment
+5,Customer E,2026-06-06,3,99200,21,Loyal / Recent
+14,Customer N,2026-06-13,4,78200,14,Champions
+9,Customer I,2026-06-07,8,74700,20,Champions
+7,Customer G,2026-03-17,2,72000,102,Regular
+2,Customer B,2026-06-18,4,69100,9,Champions
+11,Customer K,2026-05-25,3,67000,33,Loyal / Recent
+10,Customer J,2026-06-26,4,54800,1,Champions
+3,Customer C,2026-05-19,7,52700,39,Champions
+4,Customer D,2026-06-22,9,30500,5,Loyal / Recent
+16,Customer P,2026-04-28,2,25500,60,Loyal / Recent
+8,Customer H,2026-05-01,3,19500,57,Loyal / Recent
+12,Customer L,2026-06-19,4,10200,8,Loyal / Recent
+15,Customer O,2026-06-03,2,8300,24,Loyal / Recent
+1,Customer A,2026-04-07,1,6400,81,Regular
+13,Customer M,2026-03-16,2,5700,103,Regular
+6,Customer F,2026-05-05,2,3000,53,Loyal / Recent

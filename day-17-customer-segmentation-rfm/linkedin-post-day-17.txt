@@ -1,0 +1,21 @@
+Day 17 of my 20-day Python + Data Analyst plan ✅
+
+Today: Customer Segmentation with RFM basics 👥
+
+I grouped 16 sample customers by Recency (days since last order),
+Frequency (how often they order) and Monetary (total spend):
+
+🏆 Champions: just 5 customers = Rs 3,29,500 (48.7% of revenue)
+🔁 Loyal/Recent: 8 customers = Rs 2,63,200 (38.9%)
+👤 Regular: 3 customers = Rs 84,100 (12.4%)
+
+My learning: the top 5 customers alone give 58.1% of revenue.
+Keeping repeat buyers happy is as important as finding new ones.
+And no customer was "at risk" yet — 15 of 16 ordered more than once.
+
+Sample data (60 orders, Rs 6,76,800), built with Python + Pandas,
+cross-check difference = 0.
+
+GitHub: https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-17-customer-segmentation-rfm
+
+#DataAnalyst #Python #Pandas #RFM #CustomerSegmentation #LearningInPublic #Fresher
