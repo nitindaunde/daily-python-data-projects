@@ -1,0 +1,21 @@
+Day 18 of my 20-day Python + Data Analyst plan ✅
+
+Today: my first Simple Prediction model 📈
+
+I used 24 weeks of sample data (ad spend vs sales) and fitted a
+Linear Regression line — writing the formula in plain Python first,
+so I understand what the model is actually doing:
+
+📐 Sales = Rs 44,924 + 3.08 x Ad Spend
+🎯 Test weeks the model never saw: average error Rs 5,790, R2 0.90
+💡 Example: Rs 20,000 ad spend -> predicted sales about Rs 1,06,531
+
+My learning: train/test split matters. Testing on unseen weeks is
+the honest check — and real data is messier than sample data, so a
+real model would also need price, season and stock.
+
+Sample data, built with Python + Pandas, cross-check difference = 0.
+
+GitHub: https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-18-simple-prediction-ml
+
+#DataAnalyst #Python #Pandas #MachineLearning #LinearRegression #LearningInPublic #Fresher
