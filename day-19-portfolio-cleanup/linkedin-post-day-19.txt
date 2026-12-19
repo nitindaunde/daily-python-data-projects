@@ -1,0 +1,20 @@
+Day 19 of my 20-day Python + Data Analyst plan ✅
+
+Today: Portfolio Clean-up Day 🧹
+
+After 18 projects, I wrote a small Python audit script to check my
+own portfolio: does every project folder have a README, and is it
+linked from the main page?
+
+It found 5 problems — Days 12, 13, 15, 16 and 17 were live but not
+linked from the main README, so a recruiter opening my GitHub could
+easily miss them.
+
+Fixed. Second run: 18/18 projects checked, 0 problems ✅
+
+My learning: building is half the work. Making it easy to find is
+the other half.
+
+GitHub: https://github.com/nitindaunde/daily-python-data-projects
+
+#DataAnalyst #Python #GitHub #Portfolio #LearningInPublic #Fresher
