@@ -8,7 +8,7 @@
 
 ## What is this?
 
-One small Python + Data Analyst project every day in a 20-day plan, with bigger showcase projects along the way. **Days 1–19 are live.** Every project is runnable and explains its question, cleaning steps and findings. Where the data is sample or practice data, the project README says so clearly.
+One small Python + Data Analyst project every day in a 20-day plan, with bigger showcase projects along the way. **Days 1–20 are live.** Every project is runnable and explains its question, cleaning steps and findings. Where the data is sample or practice data, the project README says so clearly.
 
 Full outline: [`20-day-plan.md`](20-day-plan.md)
 
@@ -35,6 +35,7 @@ Full outline: [`20-day-plan.md`](20-day-plan.md)
 | 17 | [Customer Segmentation (RFM basics)](day-17-customer-segmentation-rfm) | 5 Champions = 48.7% of revenue; cross-check difference 0 |
 | 18 | [Simple Prediction with ML basics](day-18-simple-prediction-ml) | Linear Regression in plain Python; test error Rs 5,790, R2 0.90 |
 | 19 | [Portfolio Clean-up](day-19-portfolio-cleanup) | Audited all 18 project folders; fixed 5 missing links in this README |
+| 20 | [Customer Churn Analysis](day-20-customer-churn-analysis) | 300 sample customers; churn 32.7% (98/300); month-to-month 44.1%, cross-check difference 0 |
 
 ## Bigger showcase projects
 
@@ -43,7 +44,7 @@ Full outline: [`20-day-plan.md`](20-day-plan.md)
 | 7 | [Superstore Sales Analysis](day-07-superstore-sales-analysis) | ✅ Done — 180 orders, Rs 46,80,219 sales, 14.2% profit margin |
 | 14 | [E-commerce SQL + Python Analysis](day-14-ecommerce-sql-python) | ✅ Done — 60 orders joined across 3 tables in SQL, revenue Rs 6,76,800 |
 | 18 | [Simple Prediction with ML basics](day-18-simple-prediction-ml) | ✅ Done — test average error Rs 5,790, R2 0.90 on unseen weeks |
-| 20 | [Customer Churn Analysis](day-20-customer-churn-analysis) | ⏳ Planned |
+| 20 | [Customer Churn Analysis](day-20-customer-churn-analysis) | ✅ Done — 300 sample customers, churn 32.7%, high-risk 51.0% vs low-risk 15.0% |
 
 ## Tools used so far
 

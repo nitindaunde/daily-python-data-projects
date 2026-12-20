@@ -1,0 +1,301 @@
+customer_id,tenure_months,contract,monthly_charges_rs,support_tickets,churned
+C001,17,Two year,1385.0,3,0
+C002,4,Month-to-month,868.0,1,1
+C003,12,Month-to-month,1052.0,2,0
+C004,5,Month-to-month,527.0,2,1
+C005,2,One year,580.0,2,0
+C006,6,Month-to-month,1075.0,1,1
+C007,6,Month-to-month,786.0,2,1
+C008,5,Month-to-month,1028.0,1,1
+C009,25,Two year,1257.0,2,0
+C010,6,Month-to-month,845.0,0,1
+C011,1,One year,1094.0,0,1
+C012,2,Month-to-month,328.0,2,1
+C013,3,Month-to-month,417.0,0,0
+C014,19,Month-to-month,837.0,0,1
+C015,7,One year,657.0,2,1
+C016,9,Month-to-month,1303.0,1,1
+C017,7,One year,1406.0,1,0
+C018,63,One year,419.0,4,1
+C019,5,One year,1316.0,2,0
+C020,11,One year,604.0,2,0
+C021,4,Month-to-month,1487.0,0,1
+C022,2,Month-to-month,441.0,0,1
+C023,8,One year,475.0,0,0
+C024,59,Month-to-month,1389.0,1,0
+C025,5,Two year,1186.0,1,0
+C026,65,Month-to-month,469.0,2,0
+C027,1,One year,526.0,1,0
+C028,4,One year,1354.0,1,0
+C029,40,Two year,1093.0,0,0
+C030,7,Month-to-month,870.0,1,0
+C031,12,One year,959.0,3,1
+C032,5,Month-to-month,647.0,0,1
+C033,21,Month-to-month,1164.0,2,1
+C034,52,Month-to-month,413.0,1,0
+C035,5,Two year,701.0,1,0
+C036,6,Two year,1287.0,1,1
+C037,4,Month-to-month,1303.0,2,1
+C038,36,Two year,1290.0,0,0
+C039,40,One year,1461.0,0,0
+C040,10,Month-to-month,500.0,0,1
+C041,41,Month-to-month,1464.0,1,0
+C042,6,Two year,992.0,2,1
+C043,51,Month-to-month,300.0,2,0
+C044,14,Two year,1329.0,3,0
+C045,9,One year,478.0,1,0
+C046,2,Two year,300.0,0,0
+C047,22,Month-to-month,1031.0,1,0
+C048,7,Two year,931.0,0,0
+C049,15,Month-to-month,504.0,4,1
+C050,26,Month-to-month,486.0,2,1
+C051,6,Month-to-month,301.0,2,0
+C052,3,One year,910.0,0,1
+C053,52,One year,384.0,3,0
+C054,62,Month-to-month,1111.0,0,1
+C055,4,Month-to-month,314.0,0,0
+C056,7,One year,717.0,1,0
+C057,16,One year,1305.0,1,0
+C058,36,One year,996.0,1,0
+C059,5,One year,348.0,3,0
+C060,11,One year,890.0,3,0
+C061,15,Month-to-month,1292.0,1,0
+C062,2,Month-to-month,903.0,1,1
+C063,39,Month-to-month,369.0,4,1
+C064,9,Two year,1104.0,3,1
+C065,10,Two year,846.0,1,0
+C066,16,Month-to-month,913.0,1,1
+C067,16,Month-to-month,1475.0,0,0
+C068,11,Two year,608.0,2,0
+C069,2,Two year,1445.0,1,0
+C070,10,Month-to-month,744.0,4,0
+C071,3,Month-to-month,463.0,0,0
+C072,9,Month-to-month,1403.0,4,0
+C073,38,Month-to-month,682.0,0,0
+C074,24,Month-to-month,1127.0,2,0
+C075,26,One year,305.0,3,0
+C076,2,Month-to-month,481.0,0,0
+C077,14,One year,843.0,1,0
+C078,6,Month-to-month,407.0,1,0
+C079,5,One year,1437.0,1,0
+C080,11,One year,976.0,0,0
+C081,1,Month-to-month,346.0,0,1
+C082,19,One year,501.0,3,0
+C083,32,One year,724.0,4,0
+C084,49,One year,1365.0,3,0
+C085,8,One year,830.0,0,0
+C086,22,One year,1111.0,1,0
+C087,12,One year,1314.0,1,0
+C088,11,One year,1470.0,0,0
+C089,20,Two year,902.0,1,0
+C090,14,Two year,863.0,1,0
+C091,4,Two year,1023.0,0,0
+C092,19,One year,468.0,1,0
+C093,18,Month-to-month,817.0,0,0
+C094,25,One year,883.0,0,0
+C095,18,One year,563.0,0,0
+C096,6,One year,1347.0,0,0
+C097,6,Month-to-month,401.0,0,0
+C098,7,Month-to-month,1396.0,0,0
+C099,9,One year,1051.0,0,0
+C100,23,Two year,1120.0,2,1
+C101,1,Month-to-month,1449.0,0,0
+C102,5,Month-to-month,377.0,3,1
+C103,7,One year,778.0,3,0
+C104,9,One year,1114.0,2,0
+C105,5,Month-to-month,1305.0,0,1
+C106,3,Two year,669.0,0,1
+C107,54,Month-to-month,1331.0,1,1
+C108,33,One year,872.0,0,0
+C109,9,One year,1152.0,2,0
+C110,20,Month-to-month,903.0,0,0
+C111,10,Month-to-month,722.0,2,0
+C112,6,Month-to-month,905.0,3,0
+C113,34,Two year,1384.0,1,1
+C114,3,Month-to-month,458.0,1,0
+C115,21,Month-to-month,1311.0,1,0
+C116,70,One year,627.0,1,0
+C117,3,Two year,833.0,0,0
+C118,1,One year,1320.0,2,1
+C119,21,Month-to-month,1328.0,1,1
+C120,71,Month-to-month,668.0,3,1
+C121,17,One year,638.0,0,0
+C122,5,Month-to-month,898.0,1,0
+C123,5,Month-to-month,1108.0,2,0
+C124,1,Two year,373.0,2,0
+C125,6,Month-to-month,824.0,0,0
+C126,5,Month-to-month,926.0,3,1
+C127,4,Two year,1336.0,1,1
+C128,24,One year,858.0,4,0
+C129,19,One year,1454.0,0,0
+C130,52,Two year,1070.0,1,0
+C131,15,Month-to-month,609.0,0,0
+C132,64,One year,1431.0,1,0
+C133,20,Month-to-month,879.0,1,0
+C134,1,Month-to-month,998.0,2,1
+C135,6,Month-to-month,778.0,2,0
+C136,3,One year,1079.0,0,0
+C137,2,One year,1272.0,2,0
+C138,3,One year,1148.0,1,0
+C139,6,One year,1042.0,0,0
+C140,35,Month-to-month,1162.0,0,0
+C141,51,One year,467.0,0,0
+C142,5,Month-to-month,410.0,3,1
+C143,7,Month-to-month,1041.0,1,1
+C144,39,One year,857.0,2,0
+C145,6,One year,1142.0,2,1
+C146,6,One year,588.0,0,0
+C147,2,Month-to-month,1352.0,0,0
+C148,2,Month-to-month,712.0,1,1
+C149,19,Two year,762.0,0,0
+C150,5,One year,475.0,3,0
+C151,22,One year,1220.0,1,0
+C152,18,One year,1139.0,2,0
+C153,8,Month-to-month,1177.0,1,0
+C154,11,Month-to-month,736.0,3,0
+C155,23,Month-to-month,526.0,0,1
+C156,49,Month-to-month,609.0,0,0
+C157,35,One year,886.0,1,0
+C158,42,Month-to-month,1361.0,0,0
+C159,31,Two year,464.0,0,0
+C160,4,One year,878.0,1,0
+C161,5,Month-to-month,580.0,0,1
+C162,5,Month-to-month,811.0,3,1
+C163,5,One year,1149.0,3,0
+C164,1,One year,613.0,0,0
+C165,23,Month-to-month,927.0,2,0
+C166,23,Month-to-month,1453.0,2,1
+C167,23,One year,503.0,0,0
+C168,22,One year,323.0,2,0
+C169,61,Month-to-month,961.0,2,0
+C170,64,Month-to-month,1413.0,0,0
+C171,57,One year,602.0,1,0
+C172,6,One year,804.0,0,1
+C173,5,One year,1185.0,1,0
+C174,23,Two year,986.0,0,0
+C175,7,One year,399.0,2,0
+C176,11,Month-to-month,763.0,0,0
+C177,12,One year,803.0,2,0
+C178,36,Month-to-month,482.0,1,0
+C179,1,Month-to-month,430.0,2,0
+C180,3,One year,451.0,0,0
+C181,5,Month-to-month,1012.0,0,1
+C182,1,Month-to-month,1357.0,4,1
+C183,1,Month-to-month,392.0,1,0
+C184,15,Two year,634.0,2,0
+C185,9,Month-to-month,659.0,0,0
+C186,56,Month-to-month,480.0,1,0
+C187,7,Month-to-month,1320.0,2,0
+C188,8,One year,466.0,4,0
+C189,2,One year,789.0,1,1
+C190,4,Month-to-month,638.0,2,0
+C191,6,Two year,1484.0,0,1
+C192,12,Month-to-month,692.0,2,0
+C193,15,Month-to-month,629.0,1,1
+C194,18,Two year,1270.0,4,0
+C195,35,Month-to-month,1392.0,1,1
+C196,4,One year,959.0,3,1
+C197,25,One year,429.0,1,0
+C198,2,Month-to-month,310.0,1,1
+C199,64,One year,1446.0,2,0
+C200,18,Month-to-month,665.0,1,0
+C201,15,One year,531.0,0,0
+C202,24,Two year,472.0,0,0
+C203,7,Month-to-month,465.0,4,1
+C204,1,Two year,1297.0,0,0
+C205,1,Two year,1473.0,1,0
+C206,6,Two year,328.0,1,1
+C207,1,One year,911.0,0,0
+C208,45,Month-to-month,1275.0,3,1
+C209,16,Month-to-month,353.0,0,0
+C210,34,Month-to-month,1236.0,2,1
+C211,68,Two year,819.0,0,0
+C212,13,Month-to-month,1229.0,2,0
+C213,6,One year,465.0,0,0
+C214,7,Month-to-month,861.0,2,0
+C215,6,One year,624.0,0,0
+C216,23,Two year,1254.0,3,0
+C217,66,Month-to-month,714.0,0,0
+C218,17,Month-to-month,1129.0,3,1
+C219,3,One year,531.0,1,0
+C220,6,Two year,457.0,3,1
+C221,10,Month-to-month,1305.0,0,0
+C222,2,Month-to-month,1080.0,0,0
+C223,22,Month-to-month,1347.0,0,1
+C224,14,One year,1297.0,0,1
+C225,4,Month-to-month,419.0,0,1
+C226,11,One year,1284.0,0,0
+C227,10,Month-to-month,702.0,2,0
+C228,71,One year,477.0,2,1
+C229,63,Month-to-month,859.0,1,0
+C230,71,Month-to-month,677.0,3,0
+C231,9,Month-to-month,459.0,0,1
+C232,11,Two year,1175.0,2,0
+C233,9,Month-to-month,1071.0,1,0
+C234,65,One year,1463.0,2,0
+C235,25,Month-to-month,453.0,0,0
+C236,2,One year,457.0,1,1
+C237,9,Month-to-month,539.0,3,0
+C238,5,One year,974.0,0,1
+C239,59,Month-to-month,1006.0,3,0
+C240,14,Month-to-month,683.0,1,1
+C241,34,One year,388.0,0,0
+C242,3,Month-to-month,472.0,1,0
+C243,25,One year,1302.0,2,0
+C244,32,Month-to-month,1370.0,0,1
+C245,69,Month-to-month,1485.0,2,0
+C246,21,Month-to-month,850.0,0,0
+C247,5,One year,974.0,1,0
+C248,7,Month-to-month,667.0,3,0
+C249,43,Two year,1425.0,2,0
+C250,5,Month-to-month,457.0,0,1
+C251,2,One year,600.0,2,1
+C252,1,Month-to-month,486.0,1,1
+C253,20,Month-to-month,620.0,2,1
+C254,29,One year,1180.0,0,0
+C255,1,Month-to-month,1471.0,2,0
+C256,12,Two year,380.0,0,0
+C257,66,Month-to-month,1196.0,3,0
+C258,33,Two year,1228.0,1,0
+C259,4,Two year,1422.0,1,1
+C260,3,Month-to-month,328.0,3,1
+C261,11,One year,1347.0,0,1
+C262,3,One year,1277.0,2,0
+C263,7,One year,1177.0,1,0
+C264,61,Month-to-month,562.0,1,0
+C265,3,One year,452.0,1,0
+C266,7,One year,1468.0,4,1
+C267,11,Two year,911.0,1,0
+C268,7,One year,968.0,1,1
+C269,2,Month-to-month,653.0,0,1
+C270,4,Two year,1108.0,1,0
+C271,8,Month-to-month,1130.0,0,0
+C272,22,One year,1064.0,0,1
+C273,19,Month-to-month,773.0,1,1
+C274,4,Two year,576.0,0,0
+C275,1,Month-to-month,1170.0,1,1
+C276,20,Month-to-month,1328.0,2,1
+C277,5,Month-to-month,653.0,3,1
+C278,29,Month-to-month,775.0,3,1
+C279,5,Month-to-month,1090.0,2,0
+C280,2,Month-to-month,358.0,2,1
+C281,67,One year,1050.0,2,1
+C282,72,One year,833.0,3,0
+C283,2,Month-to-month,975.0,0,1
+C284,32,One year,380.0,1,1
+C285,41,Month-to-month,446.0,0,0
+C286,2,Month-to-month,532.0,0,0
+C287,60,Month-to-month,1373.0,0,0
+C288,6,Two year,1134.0,0,0
+C289,9,Month-to-month,883.0,1,1
+C290,32,Month-to-month,790.0,1,0
+C291,41,One year,1413.0,1,0
+C292,36,One year,1292.0,0,0
+C293,16,Two year,1233.0,1,0
+C294,6,One year,896.0,0,1
+C295,14,Month-to-month,1106.0,3,0
+C296,4,One year,876.0,0,0
+C297,10,One year,1391.0,0,1
+C298,12,Two year,1329.0,4,0
+C299,6,Month-to-month,896.0,3,1
+C300,6,Two year,413.0,1,0

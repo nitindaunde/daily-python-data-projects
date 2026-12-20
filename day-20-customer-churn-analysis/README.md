@@ -1,22 +1,53 @@
-# Day 20 — ⭐ Essential Project 4: End-to-End Customer Churn Analysis
+# Day 20 — Customer Churn Analysis (End-to-End)
 
-**20-day Python + Data Analyst plan — Week 3 big project (Day 20)**
+Part of my 20-day Python + Data Analyst plan. This is the final day
+and the showcase project: clean, analyse, chart, and explain.
 
-**Status: ⏳ Planned — coming on Day 20.** This folder is the home for the fourth essential project from the resume: **End-to-End Data Analyst Portfolio Project**.
+## Question
+Which customers are most likely to leave (churn), and what should
+the business watch first?
 
-## What it will cover
+## Data
+Sample data, created for practice (not a real business): 300
+customers in `churn_data.csv` — tenure, contract type, monthly
+charges, support tickets, and whether they churned.
 
-- Full pipeline — clean churn data, EDA, churn rate by customer segment
-- A simple prediction model (who is likely to churn)
-- Charts, and a one-page findings summary in this README
-- This is the showcase project for the resume
+## What I built
+- `churn_analysis.py` — full pipeline: checks the data (unique IDs,
+  no missing values), calculates churn rate by contract, tenure and
+  support tickets, builds a simple transparent risk score, and saves
+  the results and chart.
+- `churn_results.csv` — churn rate for every segment
+- `churn_chart.png` — churn by contract and by tenure
 
-## Skills it will use
+## Findings (verified by the script's cross-check)
+- Overall churn: **98 of 300 customers (32.7%)**
+- **Month-to-month contract: 44.1% churn**, vs One year 21.9% and
+  Two year 22.0% — contract type is the biggest signal here
+- **First 6 months: 46.1% churn**, vs 21.4% for 25+ months —
+  new customers need the most attention
+- More support tickets, more churn: 29.1% with 0 tickets,
+  rising to 46.2% with 4 tickets
+- Monthly charges were almost the same for churned (Rs 884) and
+  stayed (Rs 896) customers — price alone does not explain churn
+  in this sample
+- Simple risk score (month-to-month + new + many tickets):
+  high-risk customers churned at **51.0%**, low-risk at **15.0%**
+- Cross-check: every segment adds back to 300 customers and
+  98 churned, difference = 0
 
-Python, Pandas, data cleaning, EDA, SQL, Matplotlib / Seaborn, scikit-learn, and writing a clear one-page findings summary.
+## What I would tell the business
+1. Focus retention offers on month-to-month customers in their
+   first 6 months — that is where churn is highest.
+2. Treat repeated support tickets as an early warning, not just
+   a support cost.
+3. Do not start with a price cut — charges did not separate
+   churned from stayed customers in this data.
 
-## Daily work that builds up to it
+Honest limit: this is sample data with a built-in pattern, so the
+exact percentages will not match a real business. The method —
+segment, compare, cross-check — is the real skill.
 
-- Days 1–19 — every daily project, plus the Day 7, Day 14 and Day 18 essential projects, and the Day 19 portfolio clean-up
+Run: `python3 churn_analysis.py` (needs pandas + matplotlib)
 
-*No results here yet — they will be added on Day 20, only after the code has run and the numbers are verified. After Day 20: LinkedIn summary post with all links, resume update, then job applications start.*
+20 days complete. Next: summary post with all 20 project links.

@@ -1,0 +1,13 @@
+segment,count,sum,churn_rate_pct,group
+Month-to-month,145,64,44.1,contract
+One year,105,23,21.9,contract
+Two year,50,11,22.0,contract
+0-6 months,115,53,46.1,tenure
+7-12 months,58,13,22.4,tenure
+13-24 months,57,17,29.8,tenure
+25+ months,70,15,21.4,tenure
+0,103,30,29.1,support_tickets
+1,87,27,31.0,support_tickets
+2,61,20,32.8,support_tickets
+3,36,15,41.7,support_tickets
+4,13,6,46.2,support_tickets

@@ -1,0 +1,21 @@
+Day 20 of my 20-day Python + Data Analyst plan ✅
+
+Final day: Customer Churn Analysis — my end-to-end showcase project.
+
+300 sample customers, full pipeline: data checks, churn rate by
+segment, charts, and a simple risk score.
+
+What I found:
+• Overall churn: 32.7% (98 of 300)
+• Month-to-month contract: 44.1% churn vs ~22% on yearly plans
+• First 6 months: 46.1% churn — new customers leave the most
+• High-risk score customers: 51.0% churn vs 15.0% low-risk
+• Monthly charges were almost the same for both groups — price
+  alone did not explain churn
+
+My learning from 20 days: clean first, segment second, cross-check
+always. Every number in this project adds back to the total.
+
+GitHub: https://github.com/nitindaunde/daily-python-data-projects/tree/main/day-20-customer-churn-analysis
+
+#DataAnalyst #Python #CustomerChurn #Portfolio #LearningInPublic #Fresher
